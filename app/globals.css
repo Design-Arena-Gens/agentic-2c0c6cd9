@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  background: radial-gradient(1200px 800px at 50% 40%, rgba(17, 243, 255, 0.08), transparent),
+              radial-gradient(900px 600px at 70% 60%, rgba(155, 92, 255, 0.08), transparent),
+              #06080F;
+  color: white;
+}
+
+.hud-ring {
+  box-shadow: 0 0 0 2px rgba(17, 243, 255, 0.35), inset 0 0 50px rgba(17, 243, 255, 0.25), 0 0 80px rgba(17, 243, 255, 0.25);
+}
+
+.glass {
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.08);
+}
